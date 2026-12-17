@@ -1,0 +1,11 @@
+/file/read-case "fluent/comb_autosave-1.cas.h5"
+/file/read-data "fluent/comb_autosave-1-01000.dat.h5"
+/solve/patch
+fluid
+()
+species
+0
+0.02
+exit
+yes
+/exit yes

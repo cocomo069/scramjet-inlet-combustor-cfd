@@ -1,0 +1,16 @@
+/file/read-case "fluent/comb_autosave-1.cas.h5"
+/file/read-data "fluent/comb_autosave-1-01000.dat.h5"
+/solve/patch
+fluid
+()
+species-2
+0.02
+/report/volume-integrals/mass-avg
+fluid
+()
+h2o
+yes
+"../results/patch_check.txt"
+exit
+yes
+/exit yes
