@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+                  Total Pressure                 [Pa]
+-------------------------------- --------------------
+                       throat-ci            834713.63

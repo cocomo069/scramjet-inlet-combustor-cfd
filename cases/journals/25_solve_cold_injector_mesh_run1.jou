@@ -1,0 +1,117 @@
+/file/confirm-overwrite yes
+/file/read-case "mesh/scramjet_medium_inj.msh"
+/define/materials/change-create
+air
+air
+yes
+ideal-gas
+no
+no
+yes
+sutherland
+three-coefficient-method
+1.716e-05
+273.11
+110.56
+no
+no
+no
+/define/models/solver/density-based-implicit
+yes
+/define/models/viscous/kw-sst
+yes
+/define/operating-conditions/operating-pressure
+0
+/define/boundary-conditions/pressure-far-field
+inflow
+no
+1171.9
+no
+6
+no
+226.65
+no
+1
+no
+0
+no
+no
+yes
+1
+10
+/define/boundary-conditions/pressure-far-field
+farfield-top
+no
+1171.9
+no
+6
+no
+226.65
+no
+1
+no
+0
+no
+no
+yes
+1
+10
+/define/boundary-conditions/zone-type
+h2-inlet
+wall
+/file/auto-save/data-frequency 500
+/file/auto-save/root-name "fluent/coldinj_autosave"
+/solve/initialize/compute-defaults/pressure-far-field inflow
+/solve/initialize/initialize-flow
+
+/solve/set/courant-number 0.5
+/solve/iterate 400
+/solve/set/courant-number 1
+/solve/iterate 600
+/solve/set/courant-number 2
+/solve/iterate 1500
+/file/write-case-data "fluent/coldinj_final.cas"
+/surface/line-surface throat-ci 0.40247 0.08945 0.40247 0.09998
+/report/surface-integrals/mass-weighted-avg
+throat-ci
+()
+total-pressure
+yes
+"../results/coldinj_tpr_throat.txt"
+/report/surface-integrals/mass-weighted-avg
+throat-ci
+()
+mach-number
+yes
+"../results/coldinj_mach_throat.txt"
+/report/fluxes/mass-flow
+yes
+yes
+"../results/coldinj_massflux.txt"
+/file/export/ascii
+"../results/coldinj_field.csv"
+()
+yes
+pressure
+temperature
+mach-number
+density
+x-velocity
+y-velocity
+total-pressure
+()
+yes
+/file/export/ascii
+"../results/coldinj_wall.csv"
+wall-body
+wall-combustor
+wall-cowl-inner
+()
+yes
+pressure
+temperature
+()
+no
+exit
+yes
+/exit yes

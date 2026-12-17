@@ -1,0 +1,6 @@
+COMMAND FILE:
+  CFX Post Version = 21.1
+END
+> load filename=fluent/cold_medium_final.cas.h5
+> getstate
+>quit

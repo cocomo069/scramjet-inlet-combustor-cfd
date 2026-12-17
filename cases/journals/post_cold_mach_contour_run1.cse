@@ -1,0 +1,22 @@
+COMMAND FILE:
+  CFX Post Version = 21.1
+END
+> load filename=fluent/cold_medium_final.cas.h5
+CONTOUR:Contour 1
+  Location List = /DOMAIN GROUP:All Domains
+  Colour Variable = Mach Number
+  Number of Contours = 41
+  Colour Map = Default Colour Map
+  Domain List = All Domains
+END
+VIEW:View 1
+  Camera Mode = User Specified
+END
+HARDCOPY:
+  Hardcopy Filename = ../figures/ansys_cold_mach.png
+  Hardcopy Format = png
+  Image Scale = 200
+  White Background = On
+END
+> print
+>quit

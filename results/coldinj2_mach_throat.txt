@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+                     Mach Number                     
+-------------------------------- --------------------
+                      throat-ci2            2.2200919

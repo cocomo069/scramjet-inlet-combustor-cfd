@@ -1,0 +1,7 @@
+/file/read-case "mesh/test_box.msh"
+/mesh/check
+/mesh/quality
+/report/summary no
+exit
+yes
+/exit yes

@@ -1,0 +1,16 @@
+                          "Flux Report"
+
+                  Mass Flow Rate               [kg/s]
+-------------------------------- --------------------
+                    farfield-top         0.0010761013
+                        h2-inlet                   -0
+                          inflow            9.7818826
+                       int-fluid           -7963.1185
+                          outlet            -9.377518
+               symmetry-upstream                   -0
+                       wall-body                   -0
+                  wall-combustor                   -0
+                 wall-cowl-inner                   -0
+                 wall-cowl-outer                   -0
+                ---------------- --------------------
+                             Net           0.40544075

@@ -1,0 +1,51 @@
+/file/read-case "fluent/coldinj_final.cas.h5"
+/file/read-data "fluent/coldinj_final.dat.h5"
+/file/auto-save/data-frequency 500
+/file/auto-save/root-name "fluent/coldinj2_autosave"
+/solve/set/courant-number 2
+/solve/iterate 1500
+/file/write-case-data "fluent/coldinj2_final.cas"
+/surface/line-surface throat-ci2 0.40247 0.08945 0.40247 0.09998
+/report/surface-integrals/mass-weighted-avg
+throat-ci2
+()
+total-pressure
+yes
+"../results/coldinj2_tpr_throat.txt"
+/report/surface-integrals/mass-weighted-avg
+throat-ci2
+()
+mach-number
+yes
+"../results/coldinj2_mach_throat.txt"
+/report/fluxes/mass-flow
+yes
+yes
+"../results/coldinj2_massflux.txt"
+/file/export/ascii
+"../results/coldinj2_field.csv"
+()
+yes
+pressure
+temperature
+mach-number
+density
+x-velocity
+y-velocity
+total-pressure
+()
+yes
+/file/export/ascii
+"../results/coldinj2_wall.csv"
+wall-body
+wall-combustor
+wall-cowl-inner
+()
+yes
+pressure
+temperature
+()
+no
+exit
+yes
+/exit yes

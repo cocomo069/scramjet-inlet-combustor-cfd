@@ -1,0 +1,36 @@
+/file/read-case "fluent/cold_fine_final.cas.h5"
+/file/read-data "fluent/cold_fine_final.dat.h5"
+/solve/set/courant-number 2
+/solve/iterate 1500
+/file/write-case-data "fluent/cold_fine2_final.cas"
+/surface/line-surface throat-fi2 0.40247 0.08945 0.40247 0.09998
+/report/surface-integrals/mass-weighted-avg
+throat-fi2
+()
+total-pressure
+yes
+"../results/fine2_tpr_throat.txt"
+/report/surface-integrals/mass-weighted-avg
+throat-fi2
+()
+mach-number
+yes
+"../results/fine2_mach_throat.txt"
+/report/fluxes/mass-flow
+yes
+yes
+"../results/fine2_massflux.txt"
+/file/export/ascii
+"../results/fine2_wall.csv"
+wall-body
+wall-combustor
+wall-cowl-inner
+()
+yes
+pressure
+temperature
+()
+no
+exit
+yes
+/exit yes

@@ -1,0 +1,77 @@
+/file/confirm-overwrite yes
+/file/read-case "fluent/comb_autosave-1.cas.h5"
+/file/read-data "fluent/comb_autosave-1-01000.dat.h5"
+/solve/patch
+fluid
+()
+()
+h2o
+no
+0.02
+/file/auto-save/data-frequency 500
+/file/auto-save/root-name "fluent/comb2_autosave"
+/solve/set/courant-number 1
+/solve/iterate 500
+/solve/set/courant-number 2
+/solve/iterate 2000
+/file/write-case-data "fluent/comb_final.cas"
+/surface/line-surface comb-exit 0.78690 0.07135 0.78690 0.09998
+/surface/line-surface throat-line3 0.40247 0.08945 0.40247 0.09998
+/report/surface-integrals/mass-weighted-avg
+comb-exit
+()
+temperature
+yes
+"../results/comb_T_exit.txt"
+/report/surface-integrals/mass-weighted-avg
+comb-exit
+()
+mach-number
+yes
+"../results/comb_M_exit.txt"
+/report/surface-integrals/mass-weighted-avg
+throat-line3
+()
+mach-number
+yes
+"../results/comb_M_throat.txt"
+/report/surface-integrals/mass-weighted-avg
+outlet
+()
+h2
+yes
+"../results/comb_h2_outlet.txt"
+/report/fluxes/mass-flow
+yes
+yes
+"../results/comb_massflux.txt"
+/file/export/ascii
+"../results/comb_field.csv"
+()
+yes
+pressure
+temperature
+mach-number
+density
+x-velocity
+y-velocity
+total-pressure
+h2
+o2
+h2o
+()
+yes
+/file/export/ascii
+"../results/comb_wall.csv"
+wall-body
+wall-combustor
+wall-cowl-inner
+()
+yes
+pressure
+temperature
+()
+no
+exit
+yes
+/exit yes

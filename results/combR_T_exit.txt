@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+              Static Temperature                  [K]
+-------------------------------- --------------------
+                       comb-exit            840.21011

@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+                     Mach Number                     
+-------------------------------- --------------------
+                       comb-exit             2.902468

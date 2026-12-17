@@ -1,0 +1,17 @@
+/file/confirm-overwrite yes
+/file/read-case "fluent/cold_setup.cas.h5"
+/file/auto-save/data-frequency 500
+/file/auto-save/root-name "fluent/cold_autosave"
+/solve/initialize/compute-defaults/pressure-far-field inflow
+/solve/initialize/initialize-flow
+
+/solve/set/courant-number 1
+/solve/iterate 400
+/solve/set/courant-number 3
+/solve/iterate 600
+/solve/set/courant-number 5
+/solve/iterate 2000
+/file/write-case-data "fluent/cold_medium_final.cas"
+exit
+yes
+/exit yes

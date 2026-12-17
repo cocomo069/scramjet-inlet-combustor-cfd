@@ -1,0 +1,18 @@
+/file/read-case-data "fluent/cold_medium_final.cas.h5"
+/define/boundary-conditions/wall
+wall-body
+0
+no
+0
+no
+yes
+temperature
+no
+300
+no
+no
+no
+no
+exit
+yes
+/exit yes

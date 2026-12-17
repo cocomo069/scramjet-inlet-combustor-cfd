@@ -1,0 +1,52 @@
+/file/confirm-overwrite yes
+/file/read-case "fluent/coldwall_autosave-3.cas.h5"
+/file/read-data "fluent/coldwall_autosave-3-04000.dat.h5"
+/file/auto-save/data-frequency 500
+/file/auto-save/root-name "fluent/coldwall2_autosave"
+/solve/set/courant-number 2
+/solve/iterate 1600
+/file/write-case-data "fluent/cold_medium_coldwall.cas"
+/surface/line-surface throat-line2 0.40247 0.08945 0.40247 0.09998
+/report/surface-integrals/mass-weighted-avg
+throat-line2
+()
+total-pressure
+yes
+"../results/coldwall_tpr_throat.txt"
+/report/surface-integrals/mass-weighted-avg
+throat-line2
+()
+mach-number
+yes
+"../results/coldwall_mach_throat.txt"
+/report/fluxes/mass-flow
+yes
+yes
+"../results/coldwall_massflux.txt"
+/file/export/ascii
+"../results/coldwall_field.csv"
+()
+yes
+pressure
+temperature
+mach-number
+density
+x-velocity
+y-velocity
+total-pressure
+()
+yes
+/file/export/ascii
+"../results/coldwall_wall.csv"
+wall-body
+wall-combustor
+wall-cowl-inner
+()
+yes
+pressure
+temperature
+()
+no
+exit
+yes
+/exit yes

@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+            Mass fraction of h2o                     
+-------------------------------- --------------------
+                          outlet         0.0075723852

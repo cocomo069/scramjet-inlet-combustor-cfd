@@ -1,0 +1,44 @@
+COMMAND FILE:
+  CFX Post Version = 21.1
+END
+> load filename=fluent/cold_medium_final.cas.h5
+CONTOUR:Contour 1
+  Location List = symmetry 1
+  Colour Variable = Pressure
+  Number of Contours = 41
+  Colour Map = Default Colour Map
+  Domain List = All Domains
+  Visibility = On
+END
+VIEW:View 1
+  Camera Mode = User Specified
+  CAMERA:
+    Option = Pivot Point and Quaternion
+    Pivot Point = 0.44, 0.15, 0
+    Scale = 1.8
+    Pan = 0, 0
+    Rotation Quaternion = 0, 0, 0, 1
+  END
+END
+HARDCOPY:
+  Hardcopy Filename = ../figures/ansys_cold_pressure.png
+  Hardcopy Format = png
+  Image Scale = 200
+  White Background = On
+END
+> print
+CONTOUR:Contour 1
+  Colour Variable = Temperature
+END
+HARDCOPY:
+  Hardcopy Filename = ../figures/ansys_cold_temperature.png
+END
+> print
+CONTOUR:Contour 1
+  Colour Variable = Velocity
+END
+HARDCOPY:
+  Hardcopy Filename = ../figures/ansys_cold_velocity.png
+END
+> print
+>quit

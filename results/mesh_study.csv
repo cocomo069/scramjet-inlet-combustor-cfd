@@ -1,0 +1,4 @@
+Level,Cells,TPR at throat,Throat Mach,Net mass imbalance [%]
+Coarse,"99,186",0.443,2.29,1.4
+Medium,"163,182",0.447,2.22,2.2
+Fine,"252,776",0.450,2.23,2.1

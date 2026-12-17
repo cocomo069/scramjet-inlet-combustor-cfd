@@ -1,0 +1,6 @@
+/file/read-case "mesh/scramjet_medium.msh"
+/mesh/check
+/mesh/quality
+exit
+yes
+/exit yes

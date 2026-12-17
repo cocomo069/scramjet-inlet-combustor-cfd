@@ -1,0 +1,26 @@
+/file/read-case "mesh/scramjet_medium_inj.msh"
+/define/models/species/species-transport
+yes
+hydrogen-air
+/define/models/species/volumetric-reactions
+yes
+/define/materials/change-create
+hydrogen-air
+hydrogen-air
+no
+no
+no
+yes
+ideal-gas
+no
+no
+no
+no
+no
+no
+/define/models/species/set-turb-chem-interaction
+
+q
+exit
+yes
+/exit yes

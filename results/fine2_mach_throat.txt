@@ -1,0 +1,6 @@
+                         "Surface Integral Report"
+
+           Mass-Weighted Average
+                     Mach Number                     
+-------------------------------- --------------------
+                      throat-fi2            2.2286864
